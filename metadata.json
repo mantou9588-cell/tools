@@ -1,0 +1,6 @@
+{
+  "name": "肺癌化疗剂量计算与对比系统",
+  "description": "一个用于计算和对比肺癌化疗药物剂量的专业医学工具，支持体表面积（BSA）与肌酐清除率（Calvert公式）计算，支持两次用药记录并排对比，并可一键生成PDF医学报表。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
